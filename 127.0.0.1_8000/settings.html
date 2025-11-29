@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- Mirrored from 127.0.0.1:8000/settings by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 29 Nov 2025 01:30:00 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Configuración | Cartagena App</title>
+
+    
+    <link href="../cdn.jsdelivr.net/npm/bootstrap%405.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="../cdn.jsdelivr.net/npm/bootstrap-icons%401.11.1/font/bootstrap-icons.css">
+
+    
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="">
+
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+            <img src="images/hat.png" alt="Sombrero Vueltiao" style="height:40px; width:40px; object-fit:contain; margin-right:10px;">
+            <span>Cartagena Guía Segura</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="about.html"> Acerca </a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                <li class="nav-item"><a class="nav-link" href="support.html"> Soporte </a></li>
+                <li class="nav-item"><a class="nav-link" href="terms.html"> Términos </a></li>
+                <li class="nav-item"><a class="nav-link" href="settings.html"> Configuración </a></li>
+
+                
+                                    <li class="nav-item"><a class="nav-link fw-bold" href="login.html"> Iniciar Sesión </a></li>
+                
+                
+                <li class="nav-item ms-3">
+                                            <a href="index.html" class="btn btn-outline-dark btn-sm">EN</a>
+                                    </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="container-fluid py-4">
+    <div class="container py-5">
+    <h2 class="fw-bold text-cartagena-terracota mb-4">
+         Configuración     </h2>
+    <div class="card p-4 shadow-sm">
+
+        <!-- Mensajes de éxito o error -->
+                
+        <!-- Usuario activo -->
+        
+        <!-- Idioma -->
+        <h4 class="fw-bold text-cartagena-blue mb-3">
+             Idioma         </h4>
+        <div class="d-flex gap-3 mb-4">
+            <a href="index.html" class="btn btn-outline-cartagena-terracota">English</a>
+            <a href="settings.html" class="btn btn-outline-cartagena-terracota">Español</a>
+        </div>
+
+        <!-- Tema -->
+        <h4 class="fw-bold text-cartagena-blue mb-3">
+             Apariencia         </h4>
+        <div class="form-check form-switch mb-3 d-flex align-items-center gap-2">
+            <input class="form-check-input" type="checkbox" id="theme-switch">
+            <label class="form-check-label mb-0" for="theme-switch">
+                 Modo Oscuro             </label>
+            <i class="bi bi-question-circle" data-bs-toggle="tooltip" title=" Tema oscuro elegante para todas las páginas "></i>
+        </div>
+
+        <!-- Notificaciones -->
+        <h4 class="fw-bold text-cartagena-blue mb-3">
+             Notificaciones         </h4>
+        <div class="form-check form-switch mb-3 d-flex align-items-center gap-2">
+            <input class="form-check-input" type="checkbox" id="notif-switch" checked>
+            <label class="form-check-label mb-0" for="notif-switch">
+                 Recibir actualizaciones y recomendaciones             </label>
+            <i class="bi bi-question-circle" data-bs-toggle="tooltip" title=" Activar o desactivar notificaciones "></i>
+        </div>
+
+        <!-- Accesibilidad -->
+        <h4 class="fw-bold text-cartagena-blue mb-3">
+             Accesibilidad         </h4>
+        <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="big-text">
+            <label class="form-check-label mb-0" for="big-text">
+                 Activar texto grande             </label>
+        </div>
+        <div class="form-check d-flex align-items-center gap-2 mb-2">
+            <input class="form-check-input" type="checkbox" id="high-contrast">
+            <label class="form-check-label mb-0" for="high-contrast">
+                 Modo de alto contraste             </label>
+            <i class="bi bi-question-circle" data-bs-toggle="tooltip" title=" Mejora contraste para accesibilidad "></i>
+        </div>
+
+        <!-- Ajustes de cuenta solo si hay sesión -->
+        
+    </div>
+</div>
+</div>
+
+
+<footer class="text-center py-4 mt-5">
+    <p class="text-muted small mb-0">© 2025 Cartagena Guía Segura — All rights reserved.</p>
+</footer>
+
+
+<script src="../cdn.jsdelivr.net/npm/bootstrap%405.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../code.jquery.com/jquery-3.7.1.min.js"></script>
+
+
+<script>
+    if(localStorage.getItem('darkMode') === 'enabled'){
+        document.body.classList.add('dark-mode');
+    }
+
+    const themeSwitch = document.getElementById('theme-switch');
+    if(themeSwitch){
+        themeSwitch.checked = localStorage.getItem('darkMode') === 'enabled';
+        themeSwitch.addEventListener('change', function(){
+            document.body.classList.toggle('dark-mode');
+            if(this.checked){
+                localStorage.setItem('darkMode', 'enabled');
+            } else {
+                localStorage.setItem('darkMode', 'disabled');
+            }
+        });
+    }
+
+    const bigTextSwitch = document.getElementById('big-text');
+    if(bigTextSwitch){
+        bigTextSwitch.addEventListener('change', function() {
+            document.body.classList.toggle('big-text');
+        });
+    }
+    const highContrastSwitch = document.getElementById('high-contrast');
+    if(highContrastSwitch){
+        highContrastSwitch.addEventListener('change', function() {
+            document.body.classList.toggle('high-contrast');
+        });
+    }
+
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    [...tooltipTriggerList].map(t => new bootstrap.Tooltip(t));
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Tooltips de Bootstrap
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+    tooltipTriggerList.map(function (el) {
+        return new bootstrap.Tooltip(el);
+    });
+
+    // Modo oscuro persistente
+    const themeSwitch = document.getElementById('theme-switch');
+    const currentTheme = localStorage.getItem('theme');
+    if(currentTheme === 'dark') {
+        document.body.classList.add('dark-mode');
+        themeSwitch.checked = true;
+    }
+    themeSwitch.addEventListener('change', () => {
+        document.body.classList.toggle('dark-mode', themeSwitch.checked);
+        localStorage.setItem('theme', themeSwitch.checked ? 'dark' : 'light');
+    });
+
+    // Accesibilidad
+    const bigTextCheckbox = document.getElementById('big-text');
+    bigTextCheckbox.addEventListener('change', () => document.body.classList.toggle('big-text', bigTextCheckbox.checked));
+
+    const contrastCheckbox = document.getElementById('high-contrast');
+    contrastCheckbox.addEventListener('change', () => document.body.classList.toggle('high-contrast', contrastCheckbox.checked));
+});
+</script>
+</body>
+
+<!-- Mirrored from 127.0.0.1:8000/settings by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 29 Nov 2025 01:30:00 GMT -->
+</html>
